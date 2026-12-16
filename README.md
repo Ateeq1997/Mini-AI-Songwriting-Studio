@@ -2,6 +2,8 @@
 
 A small Next.js app that writes song lyrics and music-generation prompts with AI. Users sign up, get 10 credits, and can reopen everything they have generated.
 
+**Live app:** https://mini-ai-songwriting-studio.vercel.app
+
 **Stack:** Next.js 16, TypeScript, Tailwind CSS, PostgreSQL, Google Gemini API (free tier)
 
 ## Run it locally
