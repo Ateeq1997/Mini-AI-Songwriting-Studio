@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-desk: #e9edf0;
+  --color-sheet: #ffffff;
+  --color-ink: #14232e;
+  --color-muted: #52636f;
+  --color-line: #c7d0d6;
+  --color-accent: #bf3522;
+  --color-accent-dark: #9c2818;
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+body {
+  background: var(--color-desk);
+  color: var(--color-ink);
+}
+
+@layer components {
+  /* 16px text stops iOS Safari zooming in when a field is focused. */
+  .field {
+    @apply mt-1.5 block w-full rounded-md border border-line bg-sheet px-3 py-2.5 text-base text-ink placeholder:text-muted/70;
+  }
+  .label {
+    @apply block text-sm font-medium;
+  }
+  .button {
+    @apply inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-md bg-accent px-5 font-semibold text-white transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:bg-muted;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
